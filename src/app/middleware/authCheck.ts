@@ -30,6 +30,8 @@ export const authCheck = async (
 
     req.user = userInfoFromToken;
 
+    console.log(req.user);
+
     next();
   } catch (error) {
     next(error);

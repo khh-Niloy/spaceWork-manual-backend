@@ -12,6 +12,7 @@ export const roleCheck = (...roles: Roles[]) => {
           "you are not permitted to visit this route with this role",
         );
       }
+      console.log(user);
       next();
     } catch (error) {
       next(error);
